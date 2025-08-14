@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ Aesthetic To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="fas fa-check-circle"></i> Aesthetic To-Do</h1>
+      <p class="subtitle">Organize your life beautifully</p>
+    </div>
+    
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-number" id="totalTasks">0</span>
+        <span class="stat-label">Total</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="completedTasks">0</span>
+        <span class="stat-label">Completed</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="pendingTasks">0</span>
+        <span class="stat-label">Pending</span>
+      </div>
+    </div>
+
+    <div class="input-section">
+      <div class="input-group">
+        <input type="text" id="input" placeholder="What needs to be done?">
+        <button id="add" class="add-btn">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <div class="priority-selector">
+        <label>Priority:</label>
+        <select id="priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <button class="filter-btn" data-filter="high">High Priority</button>
+    </div>
+
+    <div class="list-container">
+      <ul id="list"></ul>
+    </div>
+
+    <div class="actions">
+      <button id="clearCompleted" class="action-btn">
+        <i class="fas fa-trash"></i> Clear Completed
+      </button>
+      <button id="clearAll" class="action-btn">
+        <i class="fas fa-trash-alt"></i> Clear All
+      </button>
+      <button id="exportTasks" class="action-btn">
+        <i class="fas fa-download"></i> Export
+      </button>
+    </div>
+  </div>
+
+  <div id="notification" class="notification"></div>
+  
+  <script src="insdex1.js"></script>
+</body>
+</html>
